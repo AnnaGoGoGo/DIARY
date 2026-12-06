@@ -12,7 +12,7 @@
 
 ## Pre-Conditions
 
-https://app.qase.io/project/DIARY?suite=2&previewMode=modal&case=5 - первоначально должны быть выполнены и сохранены действия в разделе "Сегодня"
+Выполнить [DIARY-5](DIARY-5.md) и сохранить выбранную эмоцию в разделе «Сегодня».
 
 ## Steps
 

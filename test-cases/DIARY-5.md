@@ -49,4 +49,4 @@
 
 ## Post-Conditions
 
-Перейти к разделу "История" https://app.qase.io/project/DIARY?case=6&previewMode=side&suite=3
+Перейти в раздел «История» (см. [DIARY-6](DIARY-6.md)).
