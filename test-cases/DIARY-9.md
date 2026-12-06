@@ -18,7 +18,7 @@
 
 - **1.** Войти под своим логином и паролем
 
-- **2.** Открыть раздел "История" на следующий день после обязательного выполнения [https://app.qase.io/project/DIARY?suite=2&previewMode=modal&case=5](https://app.qase.io/project/DIARY?suite=2&previewMode=modal&case=5)
+- **2.** Открыть раздел "История" на следующий день после обязательного выполнения [DIARY-5](DIARY-5.md)
 
 ## Expected Condition
 

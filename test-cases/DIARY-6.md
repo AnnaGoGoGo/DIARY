@@ -16,7 +16,7 @@
 
 ## Steps
 
-- **1.** Открыть раздел "История" (после обязательного выполнения [https://app.qase.io/project/DIARY?suite=2&previewMode=modal&case=5](https://app.qase.io/project/DIARY?suite=2&previewMode=modal&case=5))
+- **1.** Открыть раздел "История" (после обязательного выполнения [DIARY-5](DIARY-5.md))
 
 ## Expected Condition
 
