@@ -1,5 +1,11 @@
 # DIARY-8 — Сброс эмоции настроения при смене календарного дня
 
+## Properties
+
+- **Priority** — High
+- **Severity** — Major
+- **Behavior** — Positive
+
 ## Description
 
 Проверка работы сброса эмоции настроения на следующий день
@@ -21,18 +27,3 @@
   - Вопрос: "Как настроение?"
   - **5 кнопок с изображениями эмоций (смайлы): 😄🙂😐🙁😞,** <u>**ни один смайл не выбран (не выделен обводкой)!**</u>
   - Кнопка "Сохранить"
-
-## Additional Info
-
-- **Priority** — High
-- **Severity** — Major
-- **Behavior** — Positive
-- **Type** — Functional
-- **Is flaky** — No
-- **Layer** — Not set
-- **Automation status** — Manual
-- **Status** — Actual
-- **Suite ID** — 2
-- **Suite Title** — Раздел "Сегодня"
-- **Created at** — 2026-08-26 21:08:57
-- **Is muted** — No

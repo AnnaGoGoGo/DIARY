@@ -1,5 +1,11 @@
 # DIARY-15 — Подсчет вдохов и выдохов по методу Квадрата
 
+## Properties
+
+- **Priority** — Medium
+- **Severity** — Normal
+- **Behavior** — Not set
+
 ## Description
 
 Проверка доступности функционала - подсчет вдохов и выдохов по методу Квадрата
@@ -19,18 +25,3 @@
 - **1.** Переадресация на страницу "Сегодня"
 
 - **2.** Перед пользователем открывается страница с непрерывной анимацией таймера, считающего время вдохов, выдохов и время паузы (4 секунды на каждое действие) по методу Квадрата
-
-## Additional Info
-
-- **Priority** — Medium
-- **Severity** — Normal
-- **Behavior** — Not set
-- **Type** — Other
-- **Is flaky** — No
-- **Layer** — Not set
-- **Automation status** — Manual
-- **Status** — Actual
-- **Suite ID** — 6
-- **Suite Title** — Раздел "Дыхание"
-- **Created at** — 2026-08-31 17:12:16
-- **Is muted** — No

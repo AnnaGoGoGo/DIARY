@@ -1,5 +1,11 @@
 # DIARY-1 — Авторизация пользователя с невалидными данными
 
+## Properties
+
+- **Priority** — High
+- **Severity** — Blocker
+- **Behavior** — Negative
+
 ## Description
 
 Проверка раздела авторизации несуществующего пользователя в системе (некорректные данные)
@@ -29,18 +35,3 @@
 - **2.** Ошибка авторизации с появлением информационного сообщения "Неправильный логин или пароль"
 
 - **3.** Ошибка авторизации с появлением информационного сообщения "Неправильный логин или пароль"
-
-## Additional Info
-
-- **Priority** — High
-- **Severity** — Blocker
-- **Behavior** — Negative
-- **Type** — Functional
-- **Is flaky** — No
-- **Layer** — Not set
-- **Automation status** — Manual
-- **Status** — Actual
-- **Suite ID** — 1
-- **Suite Title** — Авторизация
-- **Created at** — 2026-08-24 16:13:29
-- **Is muted** — No

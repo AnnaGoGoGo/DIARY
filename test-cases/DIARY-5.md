@@ -1,5 +1,11 @@
 # DIARY-5 — Выбор эмоции настроения
 
+## Properties
+
+- **Priority** — High
+- **Severity** — Major
+- **Behavior** — Positive
+
 ## Description
 
 Проверка функционала раздела "Сегодня": выбор и сохранение
@@ -44,18 +50,3 @@
 ## Post-Conditions
 
 Перейти к разделу "История" https://app.qase.io/project/DIARY?case=6&previewMode=side&suite=3
-
-## Additional Info
-
-- **Priority** — High
-- **Severity** — Major
-- **Behavior** — Positive
-- **Type** — Functional
-- **Is flaky** — No
-- **Layer** — Not set
-- **Automation status** — Manual
-- **Status** — Actual
-- **Suite ID** — 2
-- **Suite Title** — Раздел "Сегодня"
-- **Created at** — 2026-08-26 18:24:25
-- **Is muted** — No

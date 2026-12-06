@@ -1,5 +1,11 @@
 # DIARY-4 — Авторизация пользователя с валидными данными
 
+## Properties
+
+- **Priority** — High
+- **Severity** — Blocker
+- **Behavior** — Positive
+
 ## Description
 
 Проверка раздела авторизации существующего пользователя в системе
@@ -33,18 +39,3 @@
 ## Post-Conditions
 
 Выход из аккаунта
-
-## Additional Info
-
-- **Priority** — High
-- **Severity** — Blocker
-- **Behavior** — Positive
-- **Type** — Functional
-- **Is flaky** — No
-- **Layer** — Not set
-- **Automation status** — Manual
-- **Status** — Actual
-- **Suite ID** — 1
-- **Suite Title** — Авторизация
-- **Created at** — 2026-08-24 16:31:08
-- **Is muted** — No

@@ -1,5 +1,11 @@
 # DIARY-12 — Установка параметров в разделе
 
+## Properties
+
+- **Priority** — High
+- **Severity** — Major
+- **Behavior** — Positive
+
 ## Description
 
 Проверка выбора и установки параметров настроек
@@ -66,18 +72,3 @@
 ## Post-Conditions
 
 Выйти из аккаунта
-
-## Additional Info
-
-- **Priority** — High
-- **Severity** — Major
-- **Behavior** — Positive
-- **Type** — Functional
-- **Is flaky** — No
-- **Layer** — Not set
-- **Automation status** — Manual
-- **Status** — Actual
-- **Suite ID** — 7
-- **Suite Title** — Обновление
-- **Created at** — 2026-08-28 22:56:09
-- **Is muted** — No

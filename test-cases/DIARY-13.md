@@ -1,5 +1,11 @@
 # DIARY-13 — Вопросы и ответы на них
 
+## Properties
+
+- **Priority** — High
+- **Severity** — Major
+- **Behavior** — Positive
+
 ## Description
 
 Проверка отображения вопросов в разделе "Сегодня"
@@ -20,18 +26,3 @@ https://app.qase.io/case/DIARY-12 - обязательно задать вопр
 
 - **2.** - Под кнопкой информационное сообщение "Сохранено"
   - Ответы отобразились в разделе "История"
-
-## Additional Info
-
-- **Priority** — High
-- **Severity** — Major
-- **Behavior** — Positive
-- **Type** — Functional
-- **Is flaky** — No
-- **Layer** — Not set
-- **Automation status** — Manual
-- **Status** — Actual
-- **Suite ID** — 2
-- **Suite Title** — Раздел "Сегодня"
-- **Created at** — 2026-08-28 23:44:44
-- **Is muted** — No

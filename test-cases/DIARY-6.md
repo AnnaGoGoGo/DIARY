@@ -1,5 +1,11 @@
 # DIARY-6 — Отображение истории эмоций настроения
 
+## Properties
+
+- **Priority** — High
+- **Severity** — Major
+- **Behavior** — Positive
+
 ## Description
 
 Проверка корректности отображения истории после клика на кнопки настроений
@@ -20,18 +26,3 @@ https://app.qase.io/project/DIARY?suite=2&previewMode=modal&case=5 - перво�
 ## Post-Conditions
 
 Выход из приложения
-
-## Additional Info
-
-- **Priority** — High
-- **Severity** — Major
-- **Behavior** — Positive
-- **Type** — Functional
-- **Is flaky** — No
-- **Layer** — Not set
-- **Automation status** — Manual
-- **Status** — Actual
-- **Suite ID** — 3
-- **Suite Title** — Раздел "История"
-- **Created at** — 2026-08-26 19:15:08
-- **Is muted** — No

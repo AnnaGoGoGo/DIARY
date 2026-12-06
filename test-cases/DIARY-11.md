@@ -1,5 +1,11 @@
 # DIARY-11 — Доступность истории после выхода из аккаунта
 
+## Properties
+
+- **Priority** — High
+- **Severity** — Major
+- **Behavior** — Positive
+
 ## Description
 
 Проверка доступности истории после выхода и повторного входа в аккаунт
@@ -19,18 +25,3 @@ https://app.qase.io/project/DIARY?suite=2&previewMode=modal&case=5 - перво�
 - **1.** Переадресация на раздел "Сегодня"
 
 - **2.** В разделе "История" корректно отображены все события
-
-## Additional Info
-
-- **Priority** — High
-- **Severity** — Major
-- **Behavior** — Positive
-- **Type** — Functional
-- **Is flaky** — No
-- **Layer** — Not set
-- **Automation status** — Manual
-- **Status** — Actual
-- **Suite ID** — 3
-- **Suite Title** — Раздел "История"
-- **Created at** — 2026-08-26 22:08:16
-- **Is muted** — No

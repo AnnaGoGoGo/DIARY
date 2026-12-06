@@ -1,5 +1,11 @@
 # DIARY-2 — Регистрация пользователя с невалидными данными
 
+## Properties
+
+- **Priority** — High
+- **Severity** — Blocker
+- **Behavior** — Negative
+
 ## Description
 
 Проверка раздела регистрации нового пользователя в системе
@@ -48,18 +54,3 @@
 ## Post-Conditions
 
 Выход из аккаунта
-
-## Additional Info
-
-- **Priority** — High
-- **Severity** — Blocker
-- **Behavior** — Negative
-- **Type** — Functional
-- **Is flaky** — No
-- **Layer** — Not set
-- **Automation status** — Manual
-- **Status** — Actual
-- **Suite ID** — 1
-- **Suite Title** — Авторизация
-- **Created at** — 2026-08-24 16:15:00
-- **Is muted** — No

@@ -1,5 +1,11 @@
 # DIARY-7 — Сохранение без выбора эмоции настроения
 
+## Properties
+
+- **Priority** — High
+- **Severity** — Major
+- **Behavior** — Negative
+
 ## Description
 
 Проверка сохранения без выбора эмоции настроения
@@ -26,18 +32,3 @@
   - Кнопка "Сохранить"
 
 - **2.** Ошибка сохранения с выводом сообщения об ошибке
-
-## Additional Info
-
-- **Priority** — High
-- **Severity** — Major
-- **Behavior** — Negative
-- **Type** — Functional
-- **Is flaky** — No
-- **Layer** — Not set
-- **Automation status** — Manual
-- **Status** — Actual
-- **Suite ID** — 2
-- **Suite Title** — Раздел "Сегодня"
-- **Created at** — 2026-08-26 20:46:58
-- **Is muted** — No
