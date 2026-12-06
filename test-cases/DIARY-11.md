@@ -14,7 +14,7 @@
 
 https://app.qase.io/project/DIARY?suite=2&previewMode=modal&case=5 - первоначально должны быть выполнены и сохранены действия в разделе "Сегодня"
 
-## Repro-Steps
+## Steps
 
 - **1.** Войти под своим логином и паролем
 
